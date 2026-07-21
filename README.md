@@ -84,16 +84,7 @@ metric,2024,2025,yoy_change,status,risk_msg
 net_revenue,10588.1,11102.6,0.0486,正常,全球化仍在推进，中国大陆及海外增长强劲。
 ```
 
-## 适合写进简历的关键词
 
-- AI Agent Workflow
-- Financial Statement Analysis
-- Credit Risk Analytics
-- Streamlit Dashboard
-- Plotly Visualization
-- Pandas Data Pipeline
-- Public Filing Analysis
-- Business Opportunity Mining
 
 ## 免责声明
 
